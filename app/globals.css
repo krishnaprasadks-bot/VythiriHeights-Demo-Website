@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-forest-900: #0f291e;
+  --color-forest-800: #1a3c2c;
+  --color-forest-700: #2c5943;
+  --color-gold-500: #d4af37;
+  --color-gold-400: #e5c358;
+  --color-gold-600: #b5952f;
+  --color-sand-50: #fcfbf9;
+  --color-sand-100: #f5f0e6;
+  --color-sand-200: #eaddc7;
+  
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .glass-card-dark {
+    background: rgba(15, 41, 30, 0.6);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-sand-50);
+  color: var(--color-forest-900);
+}
